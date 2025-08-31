@@ -1,0 +1,23 @@
+[tool.poetry]
+authors = ["yuksblog <kotatu.kotatu@gmail.com>"]
+description = ""
+name = "lightning-patchcore"
+packages = [{include = "lightning_patchcore", from = "src"}]
+readme = "README.md"
+version = "0.1.0"
+
+[tool.poetry.dependencies]
+albumentations = "^2.0.8"
+lightning = "^2.4.0"
+matplotlib = "^3.9.2"
+numpy = "<2"
+opencv-python = "^4.11.0.86"
+python = "^3.11"
+timm = "^1.0.17"
+torch = "2.2.2"
+torchvision = "0.17.2"
+scikit-learn = "^1.7.1"
+
+[build-system]
+build-backend = "poetry.core.masonry.api"
+requires = ["poetry-core"]
